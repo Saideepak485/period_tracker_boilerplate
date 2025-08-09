@@ -1,0 +1,20 @@
+name: period_tracker
+description: A menstrual cycle tracker with medical alerts.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.2
+  path_provider: ^2.0.15
+  intl: ^0.19.0
+  flutter_local_notifications: ^16.3.1
+  shared_preferences: ^2.2.2
+  provider: ^6.1.2
+  crypto: ^3.0.3
+
+flutter:
+  uses-material-design: true
